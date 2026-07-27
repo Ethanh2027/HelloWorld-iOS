@@ -24,6 +24,7 @@ struct ContentView: View {
                 }
                 .onDelete(perform: deleteItems)
             }
+            .navigationTitle("Hello World my first app")
             .toolbar {
                 ToolbarItem(placement: .navigationBarTrailing) {
                     EditButton()
